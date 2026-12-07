@@ -1,0 +1,1 @@
+This directory contains the official COMSOL HIFU model which I used as a basis to develop my own model/workflow. It is VERY basic, although it might be useful to understand the basics of setting up a similar HIFU simulation.

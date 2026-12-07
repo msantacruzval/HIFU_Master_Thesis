@@ -1,0 +1,1 @@
+This directory contains the model and all of the figures used in section 5.2 of the thesis, focusing on the influence of the operating transducer frequency on the focal zone in homogeneous fatty breast tissue.

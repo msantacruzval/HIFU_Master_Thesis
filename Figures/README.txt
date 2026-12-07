@@ -1,0 +1,1 @@
+This file contains most of the original figures I created for the purpose of the report and the presentation (see the dedicated 'Defence' directory for these). All files arranged in the directories according to which section they were created for using (primarily) InkScape.

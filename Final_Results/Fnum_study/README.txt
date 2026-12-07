@@ -1,0 +1,1 @@
+This directory contains the model and the results presented in section 5.1 of my thesis, focusing on the effects of transducer geometry on a water phantom. See the model for more details.
